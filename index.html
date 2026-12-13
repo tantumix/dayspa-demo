@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAYSPA — салон краси в Дніпрі, ЖК Щасливий</title>
+<meta name="description" content="Салон краси DAYSPA у Дніпрі, ЖК Щасливий, Запорізьке шосе 28с. Манікюр, фарбування й догляд за волоссям, брови, макіяж, догляд за обличчям, електроепіляція. Послуги, адреса та запис.">
+<meta name="theme-color" content="#F7F3ED">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="DAYSPA">
+<meta property="og:title" content="DAYSPA — салон краси в Дніпрі">
+<meta property="og:description" content="Манікюр, волосся, брови й макіяж, догляд за обличчям, електроепіляція. ЖК Щасливий, Запорізьке шосе 28с.">
+<!-- Після публікації на домені додайте og:url, canonical і og:image (1200×630, реальне фото салону, повна адреса https://…) та змініть summary на summary_large_image -->
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2349372F'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-style='italic' fill='%23E8D9C8' text-anchor='middle'%3Eds%3C/text%3E%3C/svg%3E">
+<!-- ЗАПОВНИТИ: коли будуть телефон і графік, додайте в блок нижче "telephone":"+380…" та "openingHours":["Mo-Su …"] -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"DAYSPA","description":"Салон краси DAYSPA в Дніпрі, ЖК Щасливий","address":{"@type":"PostalAddress","streetAddress":"Запорізьке шосе, 28с","addressLocality":"Дніпро","addressCountry":"UA"},"sameAs":["https://www.instagram.com/dayspa.dp.schastliviy/","https://t.me/dayspadp"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500&display=swap"></noscript>
+<style>
+:root{
+  --ivory:#F7F3ED; --champ:#E8D9C8; --nude:#C9AD96; --taupe:#927968; --mocha:#49372F;
+  --ink:#3A2B24;
+  --muted:#6E584A;   /* taupe, darkened for AA on small text (6:1 on ivory) */
+  --accent:#A07E66;  /* nude, darkened for large headings on light bg */
+  --err:#9B3D2E;
+  --line:rgba(73,55,47,.16);
+  --serif:"Cormorant Garamond", "Times New Roman", serif;
+  --sans:"Manrope", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --pad:clamp(20px,5vw,72px);
+  --t-rev:.6s; --t-img:.8s; --t-head:.7s; --t-hov:.3s;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font:400 16.5px/1.65 var(--sans);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--nude);color:var(--mocha)}
+em{font-style:italic;font-weight:inherit}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--nude)}
+#main:focus-visible{outline:none} /* only a target of the skip link */
+.skip{position:fixed;left:12px;top:-80px;z-index:200;background:var(--mocha);color:var(--ivory);padding:12px 20px;border-radius:100px;font-size:14px;transition:top .3s}
+.skip:focus{top:12px}
+
+/* ---------- type ---------- */
+.eyebrow{font:500 11.5px/1.5 var(--sans);text-wrap:balance;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:36px;height:1px;background:currentColor}
+.h-xl{font:400 clamp(46px,7.2vw,118px)/.98 var(--serif);letter-spacing:-.015em}
+.h-l{font:400 clamp(40px,5.4vw,82px)/1.02 var(--serif);letter-spacing:-.01em}
+.h-xl em,.h-l em{color:var(--accent)}
+.dark .h-l em{color:var(--nude)}
+.champ .h-l em{color:#8E6F5A}
+.muted{color:var(--muted)}
+
+/* ---------- reveal system ---------- */
+.line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.line>span{display:inline-block;transform:translateY(105%);transition:transform var(--t-head) var(--ease)}
+.in .line>span,.line.in>span{transform:none}
+.line:nth-child(2)>span{transition-delay:.08s}.line:nth-child(3)>span{transition-delay:.16s}
+.fade{opacity:0;transform:translateY(20px);transition:opacity var(--t-rev) var(--ease),transform var(--t-rev) var(--ease)}
+.fade.in{opacity:1;transform:none}
+.mask img{clip-path:inset(100% 0 0 0);transform:scale(1.12);transition:clip-path var(--t-img) var(--ease),transform calc(var(--t-img) + .3s) var(--ease)}
+.mask.in img{clip-path:inset(0 0 0 0);transform:none}
+[data-d="1"]{transition-delay:.08s!important}[data-d="2"]{transition-delay:.16s!important}[data-d="3"]{transition-delay:.24s!important}[data-d="4"]{transition-delay:.32s!important}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px var(--pad);transition:padding .5s var(--ease),background .5s,transform .6s var(--ease)}
+.nav.scrolled{padding-top:14px;padding-bottom:14px;background:rgba(247,243,237,.97);box-shadow:0 1px 0 rgba(73,55,47,.08)}
+.nav.hide{transform:translateY(-100%)}
+.logo{font:500 28px/1 var(--serif);letter-spacing:.24em;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.logo small{font:400 8.5px/1 var(--sans);letter-spacing:.42em;color:var(--muted);text-transform:uppercase;padding-left:2px}
+.nav ul{display:flex;gap:clamp(16px,2.2vw,36px);list-style:none}
+.nav ul a{font-size:14px;letter-spacing:.04em;position:relative;padding:6px 0}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:2px;height:1px;width:100%;background:var(--mocha);transform:scaleX(0);transform-origin:right;transition:transform var(--t-hov) var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{--bg:var(--mocha);--fg:var(--ivory);position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 28px;min-height:48px;border-radius:100px;background:var(--bg);color:var(--fg);font:400 14px/1 var(--sans);letter-spacing:.06em;border:1px solid var(--bg);cursor:pointer;overflow:hidden;isolation:isolate;transition:color var(--t-hov) var(--ease),border-color var(--t-hov)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--nude);border-radius:inherit;transform:translateY(101%);transition:transform var(--t-hov) var(--ease);z-index:-1}
+.btn{white-space:nowrap}
+.btn .arr{width:16px;flex:none;transition:transform var(--t-hov) var(--ease)}
+@media (hover:hover){
+  .btn:hover::before{transform:none}
+  .btn:hover{color:var(--mocha);border-color:var(--nude)}
+  .btn:hover .arr{transform:translateX(4px)}
+}
+.btn.ghost{--bg:transparent;--fg:var(--mocha);border-color:rgba(73,55,47,.3)}
+.nav .btn{padding:13px 22px}
+.burger{display:none;width:44px;height:44px;border:0;background:none;cursor:pointer;position:relative}
+.burger i{position:absolute;left:10px;right:10px;height:1px;background:var(--mocha);transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger i:first-child{top:18px}.burger i:last-child{top:26px}
+.menu-open .burger i:first-child{top:22px;transform:rotate(45deg)}
+.menu-open .burger i:last-child{top:22px;transform:rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:40;background:var(--champ);padding:110px var(--pad) 36px;display:flex;flex-direction:column;justify-content:space-between;overflow-y:auto;clip-path:circle(0 at calc(100% - 44px) 44px);visibility:hidden;transition:clip-path .6s var(--ease),visibility 0s .6s}
+.menu-open .mmenu{clip-path:circle(150% at calc(100% - 44px) 44px);visibility:visible;transition:clip-path .6s var(--ease)}
+.mmenu a.big{display:block;font:400 clamp(36px,10vw,46px)/1.15 var(--serif);padding:2px 0}
+.mmenu a.big em{color:var(--muted)}
+.mmenu .soc{display:flex;gap:24px;font-size:15px;padding-top:24px}
+.mmenu .soc a{border-bottom:1px solid currentColor}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;padding:140px var(--pad) 48px;display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr auto;gap:40px 6vw;position:relative}
+.hero-copy{align-self:center;position:relative;z-index:2}
+.hero-copy .eyebrow{margin-bottom:34px}
+.hero-copy p{max-width:450px;margin:36px 0 44px;color:var(--muted);font-size:18px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-ctas.fade{opacity:1;transform:none}
+.hero-ctas>.btn{opacity:0;transform:translateY(14px);transition:opacity var(--t-rev) var(--ease),transform var(--t-rev) var(--ease),color var(--t-hov) var(--ease),border-color var(--t-hov)}
+.hero-ctas.in>.btn{opacity:1;transform:none}
+.hero-ctas.in>.btn+.btn{transition-delay:.1s,.1s,0s,0s}
+.hero-visual{position:relative;align-self:stretch;min-height:520px}
+.arch{position:absolute;inset:0 0 0 8%;border-radius:999px 999px 4px 4px;overflow:hidden;background:var(--champ)}
+.hero-small{position:absolute;left:-14%;bottom:8%;width:38%;aspect-ratio:3/4;border-radius:4px;overflow:hidden;border:8px solid var(--ivory);z-index:2;box-shadow:0 30px 60px -30px rgba(73,55,47,.35);background:var(--champ)}
+.badge{position:absolute;right:-18px;top:16%;width:132px;height:132px;z-index:3;display:grid;place-items:center;background:var(--ivory);border-radius:50%;overflow:hidden}
+.badge svg{position:absolute;inset:0;transform:rotate(-60deg);transition:transform 1.4s var(--ease) .2s}
+.badge.in svg{transform:none}
+.badge b{font:italic 400 36px/1 var(--serif);color:var(--accent)}
+.hero-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding-top:26px}
+.fact{display:flex;align-items:baseline;gap:16px}
+.fact+.fact{padding-left:clamp(16px,3vw,40px);border-left:1px solid var(--line)}
+.fact b{font:400 clamp(36px,3.6vw,54px)/1 var(--serif);white-space:nowrap}
+.fact span{font-size:13px;color:var(--muted);line-height:1.45}
+.fact a{color:var(--ink);border-bottom:1px solid var(--nude);transition:border-color .3s}
+.fact a:hover{border-color:var(--mocha)}
+.tl{color:var(--ink);border-bottom:1px solid var(--taupe)}
+.fact a,.loc-row a,.tl{position:relative}
+.fact a::after,.loc-row a::after,.tl::after{content:"";position:absolute;inset:-13px 0}
+
+/* ---------- section base ---------- */
+section{position:relative}
+section[id]{scroll-margin-top:80px}
+.sec{padding:clamp(96px,13vw,180px) var(--pad)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(48px,6vw,90px)}
+.sec-head p{max-width:380px;color:var(--muted)}
+.sec-head h2{margin-top:24px}
+.champ{background:var(--champ)}
+.dark{background:var(--mocha);color:var(--champ)}
+.dark .eyebrow{color:var(--nude)}
+
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:start}
+.about-img{position:sticky;top:110px}
+.about-img .frame{aspect-ratio:4/5;border-radius:4px;overflow:hidden;background:var(--champ)}
+.about-img figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.manifest{font:400 clamp(28px,3.4vw,50px)/1.22 var(--serif);margin:36px 0 56px}
+.manifest em{color:var(--accent)}
+.about-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;border-top:1px solid var(--line);padding-top:30px}
+.about-meta small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.about-meta p{font:500 24px/1.3 var(--serif)}
+
+/* ---------- services ---------- */
+.svc{border-top:1px solid rgba(73,55,47,.2)}
+.svc:last-child{border-bottom:1px solid rgba(73,55,47,.2)}
+.svc h3{font:inherit}
+.svc-row{width:100%;display:grid;grid-template-columns:70px 1fr 56px;align-items:center;gap:20px;padding:30px 0;background:none;border:0;text-align:left;cursor:pointer}
+.svc-row .sum{display:block;font:400 15px/1.5 var(--sans);color:var(--muted);margin-top:8px}
+.svc-row .num{font:italic 400 20px var(--serif);color:var(--muted)}
+.svc-row .name{font:400 clamp(30px,4vw,58px)/1.1 var(--serif);transition:transform .3s var(--ease),color .3s}
+.svc-row .plus{width:46px;height:46px;border-radius:50%;border:1px solid rgba(73,55,47,.3);position:relative;transition:background var(--t-hov),border-color var(--t-hov),transform .45s var(--ease)}
+.svc-row .plus::before,.svc-row .plus::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1px;background:var(--mocha);transform:translate(-50%,-50%);transition:background var(--t-hov)}
+.svc-row .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+@media (hover:hover){
+  .svc-row:hover .name{transform:translateX(12px);color:var(--muted)}
+  .svc-row:hover .plus{background:var(--mocha);border-color:var(--mocha)}
+  .svc-row:hover .plus::before,.svc-row:hover .plus::after{background:var(--ivory)}
+}
+.svc.open .plus{background:var(--mocha);border-color:var(--mocha)}
+.svc.open .plus::before,.svc.open .plus::after{background:var(--ivory)}
+.svc.open .plus{transform:rotate(135deg)}
+.svc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.svc-inner{opacity:0;transform:translateY(-6px);transition:opacity .35s,transform .45s var(--ease)}
+.svc.open .svc-inner{opacity:1;transform:none;transition-delay:.1s}
+.svc.open .svc-body{grid-template-rows:1fr}
+.svc-body>div{overflow:hidden}
+.svc-inner{display:grid;grid-template-columns:70px 1fr auto;align-items:end;gap:20px;padding:0 0 40px}
+.svc-txt{grid-column:2;max-width:500px}
+.svc-txt small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.svc-txt p+small{margin-top:24px}
+.svc-acts{display:flex;gap:10px;flex-wrap:wrap}
+.svc-acts .btn{padding:13px 22px}
+
+/* ---------- masters ---------- */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px);list-style:none}
+.m-ph{aspect-ratio:4/5;border-radius:999px 999px 4px 4px;overflow:hidden;background:var(--champ);display:grid;place-items:center;font:italic 400 clamp(90px,11vw,170px)/1 var(--serif);color:var(--accent);margin-bottom:26px}
+.team small{display:block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.team h3{font:500 clamp(30px,3vw,40px)/1.15 var(--serif);margin:6px 0 10px}
+.team p{color:var(--muted);margin-bottom:18px}
+.team .tl{font-size:14px}
+.team-note{margin-top:clamp(36px,4vw,56px);color:var(--muted)}
+
+/* ---------- quality ---------- */
+.q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,64px);list-style:none}
+.q-grid li{border-top:1px solid var(--taupe);padding-top:24px}
+.q-grid h3{font:500 clamp(26px,2.4vw,32px)/1.15 var(--serif);margin-bottom:12px}
+.q-grid p{color:var(--mocha)}
+.q-grid .tl{display:inline-block;margin-top:16px;font-size:14px}
+
+/* ---------- reviews ---------- */
+.rev{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,7vw,120px);align-items:end}
+.rev h2{margin-top:24px}
+.rev p{max-width:460px;color:var(--muted);margin-bottom:28px}
+.rev .q-grid{grid-column:1/-1}
+
+/* ---------- faq ---------- */
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,7vw,120px);align-items:start}
+.faq h2{margin-top:24px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;cursor:pointer;list-style:none;font:500 clamp(22px,1.9vw,27px)/1.25 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:24px;text-align:center;font:400 26px/1 var(--sans);color:var(--muted);transition:transform var(--t-hov) var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{max-width:560px;padding:0 44px 26px 0;color:var(--muted)}
+
+/* ---------- portfolio ---------- */
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;align-items:start}
+.g{grid-column:span 4;aspect-ratio:3/4;border-radius:4px;overflow:hidden;position:relative;background:var(--champ)}
+.g[role=button]{cursor:pointer}
+.g img{transition:clip-path var(--t-img) var(--ease),transform .5s var(--ease)}
+@media (hover:hover){.g:hover img{transform:scale(1.04)}}
+.g1{grid-column:1/5;aspect-ratio:3/4}
+.g2{grid-column:5/9;aspect-ratio:3/4}
+.g3{grid-column:9/13;aspect-ratio:3/4}
+.g4{grid-column:1/7;aspect-ratio:3/2}
+.g5{grid-column:7/13;aspect-ratio:3/2}
+.g-note{margin-top:18px;font-size:14px;color:var(--mocha)}
+.insta{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(32px,5vw,80px);margin-top:clamp(64px,8vw,110px);padding:0 clamp(24px,6vw,88px);border-radius:4px;overflow:hidden}
+.insta-copy{padding:clamp(44px,6vw,84px) 0}
+.insta h3{font:400 clamp(36px,4.4vw,66px)/1.04 var(--serif);margin:22px 0 20px}
+.insta h3 em{display:block;color:var(--nude)}
+.insta p{max-width:420px;margin-bottom:32px;color:rgba(232,217,200,.85)}
+.insta .btn{--bg:var(--champ);--fg:var(--mocha)}
+/* the hero arch again, as a doorway to the profile */
+.insta-arch{align-self:end;justify-self:center;width:100%;max-width:300px;height:82%;min-height:240px;border:1px solid rgba(232,217,200,.35);border-bottom:0;border-radius:999px 999px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:40px 16px 20px;font-size:14px;color:var(--champ);transition:background var(--t-hov)}
+.insta-arch svg{width:64px;height:64px;fill:none;stroke:var(--nude);stroke-width:.8}
+@media (hover:hover){.insta-arch:hover{background:rgba(232,217,200,.07)}}
+
+/* ---------- why ---------- */
+.why{display:grid;grid-template-columns:5fr 7fr;gap:clamp(40px,7vw,120px);align-items:start}
+.why-head{position:sticky;top:120px}
+.why-head h2{margin:24px 0 28px}
+.why-head p{color:var(--muted);max-width:360px}
+.why-list{list-style:none;counter-reset:w}
+.why-list li{display:grid;grid-template-columns:clamp(64px,8vw,120px) 1fr;gap:20px;padding:34px 0;border-top:1px solid rgba(73,55,47,.2)}
+.why-list li:last-child{border-bottom:1px solid rgba(73,55,47,.2)}
+.why-list li:nth-child(even){margin-left:clamp(0px,6vw,96px)}
+.why-list li::before{counter-increment:w;content:"0" counter(w);font:italic 400 clamp(40px,4.4vw,64px)/1 var(--serif);color:var(--accent)}
+.why-list h3{font:500 clamp(26px,2.6vw,34px)/1.15 var(--serif);margin-bottom:10px}
+.why-list p{color:var(--muted);max-width:460px}
+.why-list .tl{display:inline-block;margin-top:14px;font-size:14px}
+
+/* ---------- booking ---------- */
+.book-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,110px)}
+.book-grid h2{margin-top:24px}
+.book-intro{max-width:420px;margin-top:32px}
+.book-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.book-steps{list-style:none;margin-top:44px;border-top:1px solid rgba(73,55,47,.2);counter-reset:b}
+.book-steps li{display:flex;gap:18px;padding:16px 0;border-bottom:1px solid rgba(73,55,47,.2);font-size:15px;color:var(--muted)}
+.book-steps li::before{counter-increment:b;content:counter(b);font:italic 400 22px/1.1 var(--serif);color:var(--ink);width:18px;flex:none}
+form{background:var(--ivory);border-radius:4px;padding:clamp(24px,4vw,56px);box-shadow:0 40px 80px -50px rgba(73,55,47,.4)}
+form h3{font:400 clamp(36px,3.4vw,46px)/1.02 var(--serif);margin-bottom:8px}
+.form-lead{color:var(--muted);font-size:15px;margin-bottom:30px}
+.field{position:relative;margin-bottom:32px}
+.field input,.field select,.field textarea{display:block;width:100%;border:0;border-bottom:1px solid rgba(73,55,47,.3);background:transparent;padding:22px 0 10px;font-size:17px;outline:none;border-radius:0;appearance:none;-webkit-appearance:none;min-height:56px}
+.field select{cursor:pointer;padding-right:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236E584A'/%3E%3C/svg%3E") right 4px center no-repeat}
+.field label{position:absolute;left:0;top:22px;color:var(--muted);pointer-events:none;transition:all .4s var(--ease);font-size:16px}
+.field input,.field select{height:56px}
+.field textarea{min-height:88px;line-height:1.5;resize:vertical}
+.field:has(textarea)::after{display:none}
+.field textarea:focus{border-color:var(--mocha)}
+.hint{display:block;font-size:12.5px;line-height:1.45;color:var(--muted);margin-top:8px}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label,.field select+label{top:0;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.field::after{content:"";position:absolute;left:0;top:55px;height:1px;width:100%;background:var(--mocha);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.field:focus-within::after{transform:scaleX(1)}
+.field.bad::after{transform:scaleX(1);background:var(--err)}
+.err{display:block;font-size:12.5px;line-height:1.3;color:var(--err);margin-top:6px}
+.err:empty{display:none}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.chips-l{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;border:0}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:12px 17px;border-radius:100px;border:1px solid rgba(73,55,47,.25);font-size:14px;transition:all .35s var(--ease)}
+.chips label:hover span{border-color:var(--mocha)}
+.chips input:checked+span{background:var(--mocha);color:var(--ivory);border-color:var(--mocha)}
+.chips input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.chips-box{margin:0 0 34px;padding:0;border:0;min-width:0}
+.form-body>.btn{width:100%;justify-content:center;padding:20px}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
+.done{display:none}
+form.sent .done{display:block}
+form.sent .form-body{display:none}
+.done h3:focus{outline:none}
+.done textarea{width:100%;min-height:200px;margin:20px 0 6px;border:1px solid rgba(73,55,47,.2);border-radius:4px;background:#FBF8F4;padding:16px 18px;font:400 14px/1.65 var(--sans);resize:vertical}
+.done-acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.done-acts .btn{justify-content:center;padding:16px 18px}
+.done-acts .wide{grid-column:1/-1}
+.done .book-steps{margin:22px 0 0}
+.done .book-steps li{padding:12px 0;font-size:14px}
+.copy-msg{min-height:20px;font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.linkbtn{background:none;border:0;cursor:pointer;font-size:14px;color:var(--muted);display:block;margin:6px auto 0;padding:13px 6px;text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- location (dark) ---------- */
+.contacts{padding-bottom:clamp(70px,8vw,120px)}
+.f-top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(44px,5vw,72px)}
+.f-top h2{font:400 clamp(40px,5.4vw,82px)/1.02 var(--serif);margin-top:24px}
+.f-top h2 em{color:var(--nude)}
+.f-top>p{max-width:340px;color:rgba(232,217,200,.8)}
+.locs-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(16px,2vw,28px)}
+.map{display:flex;flex-direction:column;border-radius:28px;background:var(--ink);overflow:hidden;box-shadow:0 30px 70px rgba(20,12,9,.45);border:1px solid rgba(232,217,200,.1)}
+/* a soft desaturation keeps Google's colours in the palette; the map stays fully interactive */
+.map iframe{display:block;width:100%;flex:1;min-height:480px;border:0;background:var(--champ);filter:grayscale(.5) sepia(.15)}
+.map-social{display:flex;gap:10px;flex-wrap:wrap;padding:12px}
+.map-social a{flex:1 1 220px;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:18px;background:rgba(247,243,237,.05);border:1px solid rgba(232,217,200,.18);color:var(--ivory);font-size:14px;overflow-wrap:anywhere;transition:background var(--t-hov),color var(--t-hov)}
+@media (hover:hover){.map-social a:hover{background:var(--ivory);color:var(--mocha)}}
+.map-social svg{position:static;flex:none;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+.map-social small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.loc{border-radius:28px;background:var(--ivory);color:var(--ink);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;gap:26px}
+.loc small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.loc address{font:400 clamp(36px,3.2vw,48px)/1.04 var(--serif);font-style:normal}
+.loc address span{display:block;font:400 15px/1.5 var(--sans);color:var(--muted);margin-top:12px}
+.loc-row{border-top:1px solid var(--line);padding-top:22px}
+.loc-row b{display:block;font:500 24px/1.4 var(--serif)}
+.loc-row p{font-size:14px;color:var(--muted)}
+.loc-row p a{border-bottom:1px solid var(--nude)}
+.loc-acts .btn{padding-left:14px;padding-right:14px}
+.loc-acts{margin-top:auto;display:grid;gap:10px}
+.loc .btn{justify-content:center}
+.dark .loc :focus-visible{outline-color:var(--accent)}
+
+/* ---------- footer ---------- */
+.foot{padding:0 var(--pad) 32px;overflow:hidden}
+.f-word{font:400 clamp(50px,16.5vw,270px)/.9 var(--serif);letter-spacing:.06em;color:var(--champ);text-align:center;opacity:.9;white-space:nowrap}
+.f-word span{display:inline-block;transform:translateY(40%);opacity:0;transition:transform var(--t-head) var(--ease),opacity var(--t-head);transition-delay:calc(var(--i)*.05s)}
+.f-word.in span{transform:none;opacity:1}
+.f-bot{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:rgba(232,217,200,.75);margin-top:30px;padding-top:24px;border-top:1px solid rgba(232,217,200,.14);gap:16px 28px;flex-wrap:wrap}
+.f-bot nav,.f-bot .soc{display:flex;gap:22px;flex-wrap:wrap}
+.f-bot a{padding:12px 0;transition:color .3s}
+.f-bot a:hover{color:var(--ivory)}
+.f-note{width:100%;font-size:12px;color:rgba(232,217,200,.75)}
+
+/* ---------- lightbox ---------- */
+html:has(.lb[open]){overflow:hidden}
+.lb{border:0;padding:0;background:rgba(58,43,36,.92);color:var(--ivory);max-width:100vw;max-height:100dvh;width:100%;height:100%;overflow:hidden;touch-action:pan-y pinch-zoom}
+.lb::backdrop{background:transparent}
+.lb[open]{display:grid;place-items:center}
+.lb img{max-width:92vw;max-height:82vh;object-fit:contain;border-radius:4px;animation:lbIn .4s var(--ease)}
+@keyframes lbIn{from{opacity:0;transform:scale(.92)}}
+.lb-close,.lb-arr{position:fixed;background:none;border:0;color:var(--ivory);cursor:pointer;z-index:2;min-width:48px;min-height:48px;padding:8px;transition:opacity .3s}
+.lb-close:hover,.lb-arr:hover{opacity:.7}
+.lb-close{top:18px;right:18px;font-size:28px;line-height:1}
+.lb-arr{top:50%;transform:translateY(-50%);font:400 36px/1 var(--serif)}
+.lb-arr.prev{left:12px}
+.lb-arr.next{right:12px}
+.lb-counter{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 140px);text-align:center;font:400 13px/1.5 var(--sans);letter-spacing:.04em;opacity:.85}
+
+/* ---------- back to top ---------- */
+.btt{position:fixed;right:22px;bottom:22px;z-index:35;width:48px;height:48px;border-radius:50%;background:var(--mocha);color:var(--ivory);border:0;cursor:pointer;display:grid;place-items:center;opacity:0;transform:translateY(16px);visibility:hidden;transition:opacity var(--t-hov),transform var(--t-hov) var(--ease),visibility var(--t-hov);pointer-events:none;box-shadow:0 6px 24px -8px rgba(73,55,47,.4)}
+.btt.show{visibility:visible;opacity:1;transform:none;pointer-events:auto}
+.btt:hover{background:var(--taupe)}
+.btt svg{width:18px;height:18px}
+
+/* ---------- gallery overlay ---------- */
+.g::after{content:"Переглянути";position:absolute;inset:0;display:grid;place-items:center;background:rgba(58,43,36,.38);color:var(--ivory);font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:0;transition:opacity var(--t-hov) var(--ease)}
+@media (hover:hover){.g:hover::after{opacity:1}}
+.g:focus-visible::after{opacity:1}
+
+/* ---------- decorative separator ---------- */
+.sep{display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 0;color:var(--nude)}
+.sep::before,.sep::after{content:"";flex:1;max-width:120px;height:1px;background:currentColor;opacity:.4}
+.sep svg{width:18px;height:18px;opacity:.5;flex:none}
+
+/* floating mobile CTA */
+.fab{display:none}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .nav ul,.nav>.btn{display:none}
+  .burger{display:block;z-index:60}
+}
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr;padding-top:120px}
+  .hero-visual{min-height:auto;aspect-ratio:4/5;margin:0 0 0 12%}
+  .hero-small{left:-16%}
+  .badge{right:-6px;width:110px;height:110px}
+  .hero-facts{grid-template-columns:1fr;gap:18px}
+  .fact+.fact{border-left:0;padding-left:0}
+  .about,.why,.book-grid,.locs-grid,.rev,.faq{grid-template-columns:1fr}
+  .about-img,.why-head{position:relative;top:0}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .svc-row{grid-template-columns:40px 1fr 46px;padding:24px 0}
+  .svc-inner{grid-template-columns:1fr;gap:18px;padding-left:60px}
+  .svc-txt{grid-column:1}
+  .insta{grid-template-columns:1fr;gap:0}
+  .insta-copy{padding-bottom:40px}
+  .insta-arch{height:auto;min-height:220px;max-width:240px}
+  .gallery{grid-template-columns:1fr 1fr;gap:12px}
+  .g{grid-column:auto;aspect-ratio:3/4}.g1,.g2,.g3,.g4{grid-column:auto;aspect-ratio:3/4}
+  .g5{grid-column:1/-1}
+  .why-list li:nth-child(even){margin-left:0}
+  .map iframe{min-height:360px}
+  /* arrows move under the photo: thumb reach, and the picture stays uncovered */
+  .lb img{max-height:74vh;max-height:74dvh}
+  .lb-arr{top:auto;bottom:14px;transform:none}
+  .lb-arr.prev{left:12px}.lb-arr.next{right:12px}
+  .btt{right:14px;bottom:72px}
+  .fab{display:inline-flex;white-space:nowrap;position:fixed;left:50%;bottom:18px;z-index:35;transform:translate(-50%,160%);visibility:hidden;transition:transform .6s var(--ease),visibility .6s;box-shadow:0 20px 40px -16px rgba(73,55,47,.5)}
+  .fab.show{visibility:visible;transform:translate(-50%,0)}
+}
+@media (max-width:760px){
+  .q-grid{grid-template-columns:1fr}
+  /* masters: a compact row per person instead of three tall cards */
+  .team{grid-template-columns:1fr;gap:28px}
+  .team li{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:center}
+  .m-ph{margin:0;font-size:60px}
+  .team p{margin-bottom:12px}
+  /* phones: shorter motion, images fade instead of clip-path (cheaper on weak GPUs) */
+  :root{--t-rev:.45s;--t-img:.6s;--t-head:.55s}
+  .mask img{clip-path:none;opacity:0;transform:scale(1.04);transition:opacity var(--t-img) var(--ease),transform var(--t-img) var(--ease)!important}
+  .mask.in img{opacity:1;transform:none}
+  .sec{padding-top:88px;padding-bottom:88px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .map iframe{min-height:320px}
+  .map-social a{flex-basis:100%}
+  .row2,.done-acts,.about-meta{grid-template-columns:1fr;gap:0 24px}
+  .about-meta{gap:22px}
+  .done-acts{gap:10px}
+  .why-list li{grid-template-columns:56px 1fr;gap:14px}
+  .f-bot{flex-direction:column;align-items:flex-start}
+  .sec{padding-top:72px;padding-bottom:72px}
+  .insta{margin-top:56px}
+}
+@media (max-width:340px){
+  .btn{letter-spacing:.02em}
+}
+@media (max-width:420px){
+  .btn{padding-left:20px;padding-right:20px;gap:10px}
+  .svc-row{grid-template-columns:minmax(0,1fr) 46px;gap:14px}
+  .svc-row .num{display:none}
+  .svc-inner{padding-left:0}
+  .svc-row .name{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  /* show everything at once, no reveal motion */
+  .fade,.hero-ctas>.btn,.f-word span{opacity:1!important;transform:none!important}
+  .line>span{transform:none!important}
+  .mask img{clip-path:none!important;opacity:1!important;transform:none!important}
+}
+</style>
+<noscript><style>.badge svg{transform:none}.hero-ctas>.btn,.fade,.f-word span{opacity:1;transform:none}.line>span{transform:none}.mask img{clip-path:none;opacity:1;transform:none}.svc-body{grid-template-rows:1fr}.svc-inner{opacity:1;transform:none}.svc-row .plus{display:none}#bookForm .form-body>:not(h3,noscript){display:none}@media (max-width:1100px){.burger{display:none!important}.nav>.btn{display:inline-flex}}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Перейти до змісту</a>
+
+<!-- HEADER -->
+<header class="nav" id="nav">
+  <a href="#main" class="logo" aria-label="DAYSPA — на початок сторінки">DAYSPA<small>beauty salon</small></a>
+  <nav aria-label="Основна навігація">
+    <ul>
+      <li><a href="#about">Про нас</a></li>
+      <li><a href="#services">Послуги</a></li>
+      <li><a href="#portfolio">Галерея</a></li>
+      <li><a href="#faq">Питання</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </nav>
+  <a href="#booking" class="btn">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+  <button class="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mmenu"><i></i><i></i></button>
+</header>
+
+<div class="mmenu" id="mmenu">
+  <nav aria-label="Мобільна навігація">
+    <a class="big" href="#about">Про нас</a>
+    <a class="big" href="#services"><em>Послуги</em></a>
+    <a class="big" href="#portfolio">Галерея</a>
+    <a class="big" href="#faq">Питання</a>
+    <a class="big" href="#booking"><em>Запис</em></a>
+    <a class="big" href="#contacts">Контакти</a>
+  </nav>
+  <div class="soc"><a href="https://t.me/dayspadp" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+
+<main id="main" tabindex="-1">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="hero-copy" data-reveal>
+    <div class="eyebrow fade">Салон краси DAYSPA · Дніпро</div>
+    <h1 class="h-xl" id="hero-h">
+      <span class="line"><span>Тут стають</span></span>
+      <span class="line"><span><em>щасливішими</em></span></span>
+    </h1>
+    <p class="fade" data-d="2">Нігтьовий сервіс, волосся, брови й макіяж, догляд за обличчям та електроепіляція — в одному просторі, де кожна деталь створена для вашого комфорту.</p>
+    <div class="hero-ctas fade" data-d="3">
+      <a href="#booking" class="btn">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+      <a href="#services" class="btn ghost">Наші послуги</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="arch mask" data-reveal><img data-parallax="0.06" src="https://images.unsplash.com/photo-1713207524097-596f3c17afc3?auto=format&fit=crop&w=1100&q=80" srcset="https://images.unsplash.com/photo-1713207524097-596f3c17afc3?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w, https://images.unsplash.com/photo-1713207524097-596f3c17afc3?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w, https://images.unsplash.com/photo-1713207524097-596f3c17afc3?auto=format&amp;fit=crop&amp;w=1100&amp;q=80 1100w, https://images.unsplash.com/photo-1713207524097-596f3c17afc3?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w" sizes="(max-width:1000px) 88vw, 40vw" alt="Жінка з доглянутою шкірою на бежевому тлі" fetchpriority="high" decoding="async"></div>
+    <div class="hero-small mask" data-reveal data-d="3"><img src="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&fit=crop&w=600&q=80" srcset="https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&amp;fit=crop&amp;w=300&amp;q=80 300w, https://images.unsplash.com/photo-1610992015762-45dca7fa3a85?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w" sizes="(max-width:1000px) 34vw, 15vw" alt="Нюдовий манікюр" decoding="async"></div>
+    <div class="badge fade" data-reveal data-d="4" aria-hidden="true">
+      <svg viewBox="0 0 132 132"><defs><path id="c" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text font-family="Manrope" font-size="10.5" fill="#6E584A"><textPath href="#c" textLength="310">DAYSPA · BEAUTY · SALON · DAYSPA · BEAUTY ·</textPath></text></svg>
+      <b>ds</b>
+    </div>
+  </div>
+
+  <div class="hero-facts fade" data-reveal data-d="4">
+    <div class="fact"><b>6 600+</b><span>підписників<br>у нашому Instagram</span></div>
+    <div class="fact"><b>5</b><span>напрямів послуг<br>в одному салоні</span></div>
+    <div class="fact"><span>Ми в соцмережах —<br><a href="https://t.me/dayspadp" target="_blank" rel="noopener">Telegram</a> · <a href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">Instagram</a></span></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" aria-labelledby="about-h">
+  <figure class="about-img">
+    <div class="frame mask" data-reveal><img src="https://images.unsplash.com/photo-1763873993447-1d0be71a96d9?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1763873993447-1d0be71a96d9?auto=format&amp;fit=crop&amp;w=500&amp;q=80 500w, https://images.unsplash.com/photo-1763873993447-1d0be71a96d9?auto=format&amp;fit=crop&amp;w=900&amp;q=80 900w, https://images.unsplash.com/photo-1763873993447-1d0be71a96d9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 90vw, 38vw" alt="Жінка проходить повз світлу стійку рецепції" loading="lazy" decoding="async"></div>
+    <figcaption>Ілюстративне фото</figcaption>
+  </figure>
+  <div>
+    <h2 class="eyebrow fade" data-reveal id="about-h">Про DAYSPA</h2>
+    <p class="manifest fade" data-reveal>Ми віримо, що догляд — це не поспіх. Це час, коли можна <em>видихнути</em>, довіритися майстру і вийти з відчуттям, що день став кращим. Заради цього ми тут.</p>
+    <div class="about-meta">
+      <div class="fade" data-reveal><small>Де ми</small><p>ЖК Щасливий, Дніпро</p></div>
+      <div class="fade" data-reveal data-d="1"><small>Напрями</small><p>Нігті, волосся, брови й макіяж, обличчя, електроепіляція</p></div>
+      <div class="fade" data-reveal><small>У салоні</small><p>Спокійна атмосфера й увага до ваших побажань</p></div>
+      <div class="fade" data-reveal data-d="1"><small>Косметика</small><p>Професійні засоби, дібрані до вашої процедури</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec champ" id="services" aria-labelledby="svc-h">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow fade" data-reveal>Послуги</div>
+      <h2 class="h-l" data-reveal id="svc-h"><span class="line"><span>Все для вашої</span></span><span class="line"><span><em>краси</em></span></span></h2>
+    </div>
+    <p class="fade" data-reveal>Оберіть напрям і залиште побажання. Процедуру, вартість і тривалість узгодимо під час запису.</p>
+  </div>
+
+  <!-- ЗАПОВНИТИ: коли салон затвердить прайс, додайте в опис напряму процедури, тривалість і ціни.
+       data-book у кнопці має точно збігатися з value відповідної послуги у формі запису. -->
+  <div class="svc-list">
+    <div class="svc">
+      <h3><button class="svc-row" aria-expanded="false" aria-controls="svc-b1" id="svc-t1"><span class="num">01</span><span class="name">Нігтьовий сервіс<span class="sum">Манікюр і догляд за нігтями</span></span><span class="plus" aria-hidden="true"></span></button></h3>
+      <div class="svc-body" id="svc-b1" role="region" aria-labelledby="svc-t1"><div><div class="svc-inner">
+        <div class="svc-txt">
+          <p>Доглянуті руки й нігті у формі та кольорі, які пасують саме вам. Деталі узгодите з майстром.</p>
+          <small>Що написати в заявці</small>
+          <p data-tip>Бажану форму й колір нігтів. Якщо є приклад на фото, додайте його до повідомлення.</p>
+        </div>
+        <div class="svc-acts"><a class="btn" href="#booking" data-book="Нігтьовий сервіс" aria-label="Записатися: Нігтьовий сервіс">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a></div>
+      </div></div></div>
+    </div>
+    <div class="svc">
+      <h3><button class="svc-row" aria-expanded="false" aria-controls="svc-b2" id="svc-t2"><span class="num">02</span><span class="name">Волосся<span class="sum">Фарбування та догляд</span></span><span class="plus" aria-hidden="true"></span></button></h3>
+      <div class="svc-body" id="svc-b2" role="region" aria-labelledby="svc-t2"><div><div class="svc-inner">
+        <div class="svc-txt">
+          <p>Фарбування й догляд з урахуванням стану вашого волосся. Відтінок і процедуру підберемо разом.</p>
+          <small>Що написати в заявці</small>
+          <p data-tip>Довжину й теперішній колір волосся та який результат хочете. Фото волосся додайте до повідомлення.</p>
+        </div>
+        <div class="svc-acts"><a class="btn" href="#booking" data-book="Волосся" aria-label="Записатися: Волосся">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a></div>
+      </div></div></div>
+    </div>
+    <div class="svc">
+      <h3><button class="svc-row" aria-expanded="false" aria-controls="svc-b3" id="svc-t3"><span class="num">03</span><span class="name">Брови та макіяж<span class="sum">Брови й образ для події</span></span><span class="plus" aria-hidden="true"></span></button></h3>
+      <div class="svc-body" id="svc-b3" role="region" aria-labelledby="svc-t3"><div><div class="svc-inner">
+        <div class="svc-txt">
+          <p>Брови, які підкреслюють риси обличчя, та макіяж для особливого дня. Образ узгодите з майстром.</p>
+          <small>Що написати в заявці</small>
+          <p data-tip>Яку форму брів любите. Для макіяжу — яка подія і на котру годину ви маєте бути готові.</p>
+        </div>
+        <div class="svc-acts"><a class="btn" href="#booking" data-book="Брови та макіяж" aria-label="Записатися: Брови та макіяж">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a></div>
+      </div></div></div>
+    </div>
+    <div class="svc">
+      <h3><button class="svc-row" aria-expanded="false" aria-controls="svc-b4" id="svc-t4"><span class="num">04</span><span class="name">Догляд за обличчям<span class="sum">Догляд для вашої шкіри</span></span><span class="plus" aria-hidden="true"></span></button></h3>
+      <div class="svc-body" id="svc-b4" role="region" aria-labelledby="svc-t4"><div><div class="svc-inner">
+        <div class="svc-txt">
+          <p>Догляд з урахуванням стану шкіри та ваших побажань. Чи підходить процедура саме вам, уточніть перед записом.</p>
+          <small>Що написати в заявці</small>
+          <p data-tip>Що вас турбує і яка у вас шкіра. Вкажіть алергії та засоби, якими користуєтеся.</p>
+        </div>
+        <div class="svc-acts"><a class="btn" href="#booking" data-book="Догляд за обличчям" aria-label="Записатися: Догляд за обличчям">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a></div>
+      </div></div></div>
+    </div>
+    <div class="svc">
+      <h3><button class="svc-row" aria-expanded="false" aria-controls="svc-b5" id="svc-t5"><span class="num">05</span><span class="name">Електроепіляція<span class="sum">Видалення небажаного волосся</span></span><span class="plus" aria-hidden="true"></span></button></h3>
+      <div class="svc-body" id="svc-b5" role="region" aria-labelledby="svc-t5"><div><div class="svc-inner">
+        <div class="svc-txt">
+          <p>Видалення небажаного волосся з увагою до вашого комфорту. Зону й тривалість обговоримо перед візитом.</p>
+          <small>Що написати в заявці</small>
+          <p data-tip>Яку зону плануєте обробити та чи робили електроепіляцію раніше.</p>
+        </div>
+        <div class="svc-acts"><a class="btn" href="#booking" data-book="Електроепіляція" aria-label="Записатися: Електроепіляція">Записатися<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a></div>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- МАЙСТРИ: відвідувачі цього блоку НЕ бачать. Щоб увімкнути після погодження: перевірте дані, приберіть рядки <template> і </template>
+     та додайте <a href="#team">Майстри</a> у верхнє меню, мобільне меню й футер. -->
+<template>
+<section class="sec" id="team" aria-labelledby="team-h">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow fade" data-reveal>Майстри</div>
+      <h2 class="h-l" data-reveal id="team-h"><span class="line"><span>До кого</span></span><span class="line"><span><em>записатися</em></span></span></h2>
+    </div>
+    <p class="fade" data-reveal>Можна обрати майстриню одразу: її ім'я потрапить у вашу заявку.</p>
+  </div>
+  <!-- ЗАПОВНИТИ: МАЙСТРИ. Одна картка <li> — одна людина. Імена й спеціалізації взято з постів салону за листопад–грудень 2026, їх треба підтвердити.
+       Фото: замість літери поставте <img src="…" alt="Ольга, майстриня DAYSPA" loading="lazy">.
+       Досвід і сертифікати: додайте після опису, лише підтверджені, наприклад <p>Досвід: … років. Сертифікати: …</p> -->
+  <ul class="team">
+    <li class="fade" data-reveal><div class="m-ph" aria-hidden="true">О</div><div><small>Волосся</small><h3>Ольга</h3><p>Провідна майстриня. Фарбування, зокрема Total Blonde.</p><a class="tl" href="#booking" data-book="Волосся" data-proc="Майстриня Ольга">Записатися до Ольги</a></div></li>
+    <li class="fade" data-reveal data-d="1"><div class="m-ph" aria-hidden="true">А</div><div><small>Брови</small><h3>Анастасія</h3><p>ВІП-майстриня. Брови, які підкреслюють риси обличчя.</p><a class="tl" href="#booking" data-book="Брови та макіяж" data-proc="Майстриня Анастасія">Записатися до Анастасії</a></div></li>
+    <li class="fade" data-reveal data-d="2"><div class="m-ph" aria-hidden="true">І</div><div><small>Нігтьовий сервіс</small><h3>Ірина</h3><p>Манікюр та однотонне покриття.</p><a class="tl" href="#booking" data-book="Нігтьовий сервіс" data-proc="Майстриня Ірина">Записатися до Ірини</a></div></li>
+  </ul>
+  <p class="team-note fade" data-reveal>Інших майстрів та їхні роботи дивіться <a class="tl" href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">в Instagram салону</a>.</p>
+</section>
+</template>
+
+<!-- QUALITY -->
+<section class="sec" id="quality" aria-labelledby="q-h" style="padding-bottom:0">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow fade" data-reveal>Якість і безпека</div>
+      <h2 class="h-l" data-reveal id="q-h"><span class="line"><span>Що варто</span></span><span class="line"><span><em>знати</em></span></span></h2>
+    </div>
+  </div>
+  <ul class="q-grid">
+    <li class="fade" data-reveal><h3>Професійна косметика</h3><p>Працюємо з професійними засобами. Якщо маєте алергію або чутливу шкіру, скажіть про це майстру заздалегідь.</p></li>
+    <li class="fade" data-reveal data-d="1"><h3>Комфорт під час візиту</h3><p>Перед процедурою узгодимо ваші побажання. Якщо щось незручно, одразу скажіть майстру.</p></li>
+    <!-- ЗАПОВНИТИ: СТЕРИЛЬНІСТЬ. Коли салон опише свої правила, замініть текст: чим і як обробляють інструменти, що одноразове, як готують робоче місце. Не пишіть того, чого салон не підтвердив. -->
+    <li class="fade" data-reveal data-d="2"><h3>Чистота й інструменти</h3><p>Питати про це — нормально. Розкажемо, як готують інструменти й робоче місце до вашої процедури.</p><a class="tl" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Запитати в Instagram Direct</a></li>
+  </ul>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="sec" id="portfolio" aria-labelledby="pf-h">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow fade" data-reveal>Галерея</div>
+      <h2 class="h-l" data-reveal id="pf-h"><span class="line"><span>Естетика</span></span><span class="line"><span><em>і настрій</em></span></span></h2>
+    </div>
+    <div class="fade" data-reveal>
+      <p class="muted" style="max-width:380px">Настрій, який ми любимо. Роботи майстрів DAYSPA дивіться в нашому Instagram.</p>
+    </div>
+  </div>
+  <!-- ЗАМІНА ФОТО НА РЕАЛЬНІ:
+       місця в сітці: 1 — готова робота, 2 — манікюр, 3 — майстер за роботою, 4 — робоче місце або деталь, 5 — інтер'єр.
+       Потрібно більше фото? Додайте <div class="g mask" data-reveal><img …></div>, сітка підлаштується сама.
+       1) у кожному <img> замініть src (і srcset, якщо є кілька розмірів) на фото салону;
+       2) оновіть alt — що саме на фото (наприклад: «Нюдовий манікюр, майстер DAYSPA»);
+       3) data-full="…" — необов'язково: велике фото для перегляду;
+       4) коли всі фото будуть реальні, видаліть рядок <p class="g-note"> під галереєю:
+          позначка «ілюстративне фото» у перегляді зникне сама;
+          так само видаліть <figcaption> під фото в блоці «Про DAYSPA». -->
+  <div class="gallery">
+    <div class="g g1 mask" data-reveal><img src="https://images.unsplash.com/photo-1519421692594-d7a3f3e3fe5f?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1519421692594-d7a3f3e3fe5f?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w, https://images.unsplash.com/photo-1519421692594-d7a3f3e3fe5f?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1519421692594-d7a3f3e3fe5f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 50vw, 32vw" alt="Світле доглянуте волосся" loading="lazy" decoding="async"></div>
+    <div class="g g2 mask" data-reveal data-d="1"><img src="https://images.unsplash.com/photo-1690749072212-373daf1d58ca?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1690749072212-373daf1d58ca?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w, https://images.unsplash.com/photo-1690749072212-373daf1d58ca?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1690749072212-373daf1d58ca?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 50vw, 32vw" alt="Манікюр" loading="lazy" decoding="async"></div>
+    <div class="g g3 mask" data-reveal data-d="2"><img src="https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&fit=crop&w=800&q=80" srcset="https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w, https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1709477542170-f11ee7d471a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 50vw, 32vw" alt="Макіяж" loading="lazy" decoding="async"></div>
+    <div class="g g4 mask" data-reveal><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80" srcset="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w, https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 50vw, 45vw" alt="Пензлі й косметика для макіяжу" loading="lazy" decoding="async"></div>
+    <div class="g g5 mask" data-reveal data-d="1"><img src="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&fit=crop&w=1100&q=80" srcset="https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&amp;fit=crop&amp;w=400&amp;q=80 400w, https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w, https://images.unsplash.com/photo-1629397685944-7073f5589754?auto=format&amp;fit=crop&amp;w=1200&amp;q=80 1200w" sizes="(max-width:1000px) 100vw, 45vw" alt="Укладка локонів" loading="lazy" decoding="async"></div>
+  </div>
+  <p class="g-note">Фото в галереї ілюстративні, це не роботи салону.</p>
+  <div class="insta dark fade" data-reveal>
+    <div class="insta-copy">
+      <div class="eyebrow">Instagram</div>
+      <h3>Справжні роботи <em>на нашій сторінці</em></h3>
+      <p>Манікюр, фарбування, догляд за волоссям і брови від майстрів DAYSPA, а також новини салону.</p>
+      <a class="btn" href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">Дивитися в Instagram<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+    </div>
+    <a class="insta-arch" href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>@dayspa.dp.schastliviy</a>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<dialog class="lb" id="lb" aria-label="Перегляд фото">
+  <button class="lb-close" aria-label="Закрити">&times;</button>
+  <button class="lb-arr prev" aria-label="Попереднє фото">&#8249;</button>
+  <img alt="">
+  <button class="lb-arr next" aria-label="Наступне фото">&#8250;</button>
+  <p class="lb-counter" aria-live="polite"></p>
+</dialog>
+
+<div class="sep" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2"/><circle cx="12" cy="12" r="3"/></svg></div>
+
+<!-- WHY CHOOSE US -->
+<section class="sec" id="why" aria-labelledby="why-h">
+  <div class="why">
+    <div class="why-head">
+      <div class="eyebrow fade" data-reveal>Чому DAYSPA</div>
+      <h2 class="h-l" data-reveal id="why-h"><span class="line"><span>Причини</span></span><span class="line"><span><em>завітати</em></span></span></h2>
+      <p class="fade" data-reveal>Те, що робить запис і візит простішими.</p>
+    </div>
+    <ol class="why-list">
+      <li class="fade" data-reveal><div><h3>Усе в одному місці</h3><p>Нігті, волосся, брови, обличчя та електроепіляція — без пошуку окремих салонів.</p><a class="tl" href="#services">Переглянути послуги</a></div></li>
+      <li class="fade" data-reveal><div><h3>У ЖК «Щасливий»</h3><p>Салон на Запорізькому шосе, 28с, у Дніпрі.</p><a class="tl" href="#contacts">Карта й маршрут</a></div></li>
+      <li class="fade" data-reveal><div><h3>Роботи — ще до візиту</h3><p>Перегляньте роботи майстрів і вирішіть, чи це ваш стиль.</p><a class="tl" href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">Відкрити Instagram</a></div></li>
+      <li class="fade" data-reveal><div><h3>Запис без реєстрації</h3><p>Сайт складе текст заявки, а ви надішлете його нам в Instagram Direct.</p><a class="tl" href="#booking">Скласти заявку</a></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec" id="reviews" aria-labelledby="rev-h" style="padding-top:0">
+  <div class="rev">
+    <div>
+      <div class="eyebrow fade" data-reveal>Відгуки</div>
+      <h2 class="h-l" data-reveal id="rev-h"><span class="line"><span>Як минув</span></span><span class="line"><span><em>ваш візит?</em></span></span></h2>
+    </div>
+    <div class="fade" data-reveal>
+      <p>Розкажіть, що сподобалося і що варто змінити. Публікуємо лише справжні відгуки і тільки за вашою згодою.</p>
+      <a class="btn ghost" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Написати відгук у Direct<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+    </div>
+    <!-- ЗАПОВНИТИ: ВІДГУКИ. Коли будуть справжні відгуки зі згодою клієнтів, приберіть рядки <template> і </template>. -->
+    <template>
+    <ul class="q-grid">
+      <li><h3>[Ім'я]</h3><p>[Текст відгуку]</p></li>
+      <li><h3>[Ім'я]</h3><p>[Текст відгуку]</p></li>
+      <li><h3>[Ім'я]</h3><p>[Текст відгуку]</p></li>
+    </ul>
+    </template>
+  </div>
+</section>
+
+<!-- ПОДАРУНКОВІ СЕРТИФІКАТИ: відвідувачі цього блоку НЕ бачать.
+     Щоб увімкнути після затвердження умов: заповніть [дужки] і приберіть рядки <template> і </template>. -->
+<template>
+<section class="sec champ" id="certificates" aria-labelledby="cert-h">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">Подарункові сертифікати</div>
+      <h2 class="h-l" id="cert-h">Подаруйте <em>час для себе</em></h2>
+    </div>
+    <a class="btn" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Запитати про сертифікат<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+  </div>
+  <ul class="q-grid">
+    <li><h3>На суму</h3><p>[Номінали та термін дії]</p></li>
+    <li><h3>На процедуру</h3><p>[Які процедури можна подарувати]</p></li>
+    <li><h3>Електронний</h3><p>[Як купити, отримати й використати]</p></li>
+  </ul>
+</section>
+</template>
+
+<!-- ПРОГРАМА ЛОЯЛЬНОСТІ: відвідувачі цього блоку НЕ бачать. Умикається так само, після затвердження умов. -->
+<template>
+<section class="sec" id="loyalty" aria-labelledby="loy-h">
+  <div class="sec-head">
+    <div>
+      <div class="eyebrow">Для постійних клієнтів</div>
+      <h2 class="h-l" id="loy-h">Програма <em>лояльності</em></h2>
+    </div>
+  </div>
+  <ul class="q-grid">
+    <li><h3>Як приєднатися</h3><p>[Умови участі]</p></li>
+    <li><h3>Що ви отримуєте</h3><p>[Затверджені переваги]</p></li>
+    <li><h3>Як скористатися</h3><p>[Правила та обмеження]</p></li>
+  </ul>
+</section>
+</template>
+
+<!-- FAQ -->
+<!-- ЗАПОВНИТИ: адміністрація має підтвердити відповіді та за потреби додати правила скасування, запізнення й підготовки. -->
+<section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="faq">
+    <div>
+      <div class="eyebrow fade" data-reveal>Питання</div>
+      <h2 class="h-l" data-reveal id="faq-h"><span class="line"><span>Перед</span></span><span class="line"><span><em>візитом</em></span></span></h2>
+    </div>
+    <div class="fade" data-reveal>
+      <details name="faq"><summary>Як записатися?</summary><p>Заповніть форму на сайті, скопіюйте готовий текст і надішліть його нам в Instagram Direct. Запис діє після того, як ми підтвердимо дату й час у відповіді.</p></details>
+      <details name="faq"><summary>Як дізнатися вартість?</summary><p>Напишіть у заявці, що саме вас цікавить. Вартість назвемо у відповіді, ще до підтвердження запису.</p></details>
+      <details name="faq"><summary>Скільки часу планувати на візит?</summary><p>Це залежить від обраної процедури. Тривалість назвемо, коли підтверджуватимемо запис. Якщо ваш час обмежений, напишіть про це в побажаннях до заявки.</p></details>
+      <details name="faq"><summary>Чи потрібно готуватися?</summary><p>Запитайте про це, коли домовлятиметеся про час, або напишіть нам в <a class="tl" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Instagram Direct</a>: підкажемо, що врахувати перед вашою процедурою.</p></details>
+      <details name="faq"><summary>Як перенести або скасувати запис?</summary><p>Напишіть у той самий чат в Instagram Direct, щойно зміняться плани, — і домовимося про інший час.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="sec champ" id="booking" aria-labelledby="book-h">
+  <div class="book-grid">
+    <div>
+      <div class="eyebrow fade" data-reveal>Запис</div>
+      <h2 class="h-l" data-reveal id="book-h"><span class="line"><span>Чекаємо</span></span><span class="line"><span><em>на вас</em></span></span></h2>
+      <p class="muted book-intro fade" data-reveal>Оберіть послугу й зручний час — сайт сформує текст заявки, а ви надішлете його нам в Instagram Direct.</p>
+      <ol class="book-steps fade" data-reveal>
+        <li>Заповніть форму</li>
+        <li>Скопіюйте готовий текст заявки</li>
+        <li>Надішліть його в Instagram Direct — ми відповімо й підтвердимо час</li>
+      </ol>
+      <div class="book-links fade" data-reveal>
+        <a class="btn ghost" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Написати в Instagram Direct<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <form id="bookForm" class="fade" data-reveal novalidate aria-labelledby="form-h">
+      <div class="form-body">
+        <h3 id="form-h">Заявка на запис</h3>
+        <p class="form-lead">Поля з * обов'язкові.</p>
+        <fieldset class="chips-box">
+          <legend class="chips-l" id="svc-l">Послуга *</legend>
+          <div class="chips" id="svcGroup" role="radiogroup" aria-labelledby="svc-l" aria-describedby="e-svc">
+            <label><input type="radio" name="svc" value="Нігтьовий сервіс"><span>Нігтьовий сервіс</span></label>
+            <label><input type="radio" name="svc" value="Волосся"><span>Волосся</span></label>
+            <label><input type="radio" name="svc" value="Брови та макіяж"><span>Брови та макіяж</span></label>
+            <label><input type="radio" name="svc" value="Догляд за обличчям"><span>Догляд за обличчям</span></label>
+            <label><input type="radio" name="svc" value="Електроепіляція"><span>Електроепіляція</span></label>
+            <label><input type="radio" name="svc" value="Інше / консультація"><span>Інше</span></label>
+          </div>
+          <small class="err" id="e-svc"></small>
+        </fieldset>
+        <div class="row2">
+          <div class="field"><input id="fName" name="name" placeholder=" " required autocomplete="given-name" aria-describedby="e-name"><label for="fName">Ваше ім'я *</label><small class="err" id="e-name"></small></div>
+          <div class="field"><input id="fPhone" name="phone" type="tel" placeholder=" " required autocomplete="tel" inputmode="tel" aria-describedby="e-phone"><label for="fPhone">Телефон *</label><small class="err" id="e-phone"></small></div>
+        </div>
+        <div class="row2">
+          <div class="field"><input id="fDate" name="date" type="date" placeholder=" " aria-describedby="e-date"><label for="fDate">Бажана дата</label><small class="err" id="e-date"></small></div>
+          <div class="field"><select id="fTime" name="time"><option>Будь-який час</option><option>Ранок</option><option>День</option><option>Вечір</option></select><label for="fTime">Бажаний час</label></div>
+        </div>
+        <div class="field"><textarea id="fWish" name="wish" rows="2" maxlength="300" placeholder=" " aria-describedby="h-wish"></textarea><label for="fWish">Побажання</label><small class="hint" id="h-wish">Необов'язково.</small></div>
+        <button class="btn" type="submit">Сформувати заявку<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></button>
+        <p class="note">Сайт нічого не надсилає і не зберігає: заявку ви відправите самі в Instagram Direct.</p>
+        <noscript><p class="note">Щоб сформувати заявку, увімкніть JavaScript — або напишіть нам одразу в <a class="tl" href="https://ig.me/m/dayspa.dp.schastliviy">Instagram Direct</a>.</p></noscript>
+      </div>
+
+      <div class="done">
+        <h3 id="doneTitle" tabindex="-1">Заявку сформовано</h3>
+        <p class="form-lead" style="margin-bottom:0">Залишилось надіслати її нам: сайт не бронює час і не відправляє заявку сам.</p>
+        <ol class="book-steps">
+          <li>Натисніть «Скопіювати текст»</li>
+          <li>Відкрийте чат із салоном в Instagram Direct</li>
+          <li>Вставте текст і надішліть — ми відповімо й підтвердимо час</li>
+        </ol>
+        <label class="chips-l" for="bookText" style="display:block;margin-top:22px">Текст заявки</label>
+        <textarea id="bookText" readonly style="margin-top:10px"></textarea>
+        <div class="done-acts">
+          <button class="btn wide" type="button" data-copy>Скопіювати текст</button>
+          <a class="btn ghost wide" href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Відкрити Instagram Direct</a>
+        </div>
+        <p class="copy-msg" id="copyMsg" aria-live="polite"></p>
+        <button class="linkbtn" type="button" id="editReq">Змінити заявку</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec dark contacts" id="contacts" aria-labelledby="loc-h">
+  <div class="f-top">
+    <div>
+      <div class="eyebrow fade" data-reveal>Контакти</div>
+      <h2 data-reveal id="loc-h"><span class="line"><span>Знайдіть</span></span><span class="line"><span><em>своє щастя</em></span></span></h2>
+    </div>
+    <p class="fade" data-reveal>Чекаємо вас у ЖК «Щасливий». Побудуйте маршрут або напишіть нам, щоб домовитися про час.</p>
+  </div>
+  <div class="locs-grid">
+    <div class="map fade" data-reveal>
+      <iframe src="https://maps.google.com/maps?q=%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D1%96%D0%B7%D1%8C%D0%BA%D0%B5%20%D1%88%D0%BE%D1%81%D0%B5%2C%2028%D1%81%2C%20%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE&amp;z=16&amp;hl=uk&amp;output=embed" title="Карта: DAYSPA, Запорізьке шосе, 28с, ЖК Щасливий, Дніпро" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <div class="map-social">
+        <a href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span><small>Instagram</small>@dayspa.dp.schastliviy</span></a>
+        <a href="https://t.me/dayspadp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.2L11 20l3-4.2 4.5 3.2Z"/><path d="m9 13.2 8-5.7-6 7.2"/></svg><span><small>Telegram-канал</small>@dayspadp</span></a>
+      </div>
+    </div>
+    <div class="loc fade" data-reveal data-d="1">
+      <div><small>Адреса</small><address>Запорізьке<br>шосе, 28с<span>ЖК «Щасливий», Дніпро</span></address></div>
+      <div class="loc-row"><small>Запис і питання</small><p><a href="https://ig.me/m/dayspa.dp.schastliviy" target="_blank" rel="noopener">Написати в Instagram Direct</a></p></div>
+      <!-- ЗАПОВНИТИ: телефон. Приберіть позначки коментаря й впишіть номер:
+      <div class="loc-row"><small>Телефон</small><p><a href="tel:+380000000000">+380 …</a></p></div> -->
+      <!-- ЗАПОВНИТИ: графік, наприклад <b>Щодня 00:00–00:00</b> замість <p>…</p> -->
+      <div class="loc-row"><small>Графік роботи</small><p>Уточнюйте в повідомленні перед візитом</p></div>
+      <div class="loc-acts">
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D1%96%D0%B7%D1%8C%D0%BA%D0%B5%20%D1%88%D0%BE%D1%81%D0%B5%2C%2028%D1%81%2C%20%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE" target="_blank" rel="noopener">Прокласти маршрут<svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8h14M9 2l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#booking">Записатися</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="dark foot">
+  <div class="f-word" data-reveal aria-hidden="true"><span style="--i:0">D</span><span style="--i:1">A</span><span style="--i:2">Y</span><span style="--i:3">S</span><span style="--i:4">P</span><span style="--i:5">A</span></div>
+  <div class="f-bot">
+    <span>© 2026 DAYSPA · Салон краси в Дніпрі</span>
+    <nav aria-label="Навігація у футері"><a href="#services">Послуги</a><a href="#portfolio">Галерея</a><a href="#faq">Питання</a><a href="#booking">Запис</a><a href="#contacts">Контакти</a></nav>
+    <div class="soc"><a href="https://www.instagram.com/dayspa.dp.schastliviy/" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/dayspadp" target="_blank" rel="noopener">Telegram</a></div>
+    <p class="f-note">Демоверсія сайту. Фотографії ілюстративні й будуть замінені на матеріали салону.</p>
+  </div>
+</footer>
+
+<a href="#booking" class="btn fab" id="fab">Записатися</a>
+<button class="btt" id="btt" aria-label="Нагору"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 14V2M2 7l6-6 6 6"/></svg></button>
+
+<script>
+(() => {
+  const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // hero reveals on the next frame (no preloader: the hero image is the first paint)
+  requestAnimationFrame(() => $$('.hero [data-reveal], .hero .fade').forEach(el => el.classList.add('in')));
+
+  // scroll reveals, once per element; reduced motion shows everything at once
+  if (reduce) $$('[data-reveal], .fade').forEach(el => el.classList.add('in'));
+  else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      $$('.fade', e.target).forEach(c => c.classList.add('in'));
+      io.unobserve(e.target);
+    }), { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+    $$('[data-reveal]').forEach(el => { if (!el.closest('.hero')) io.observe(el); });
+  }
+
+  // nav, fab, parallax — one rAF per scroll
+  const nav = $('#nav'), fab = $('#fab'), booking = $('#booking');
+  // parallax only on large screens with a mouse: phones skip the per-frame work
+  const parOn = !reduce && matchMedia('(min-width:1001px) and (hover:hover)').matches, par = parOn ? $$('[data-parallax]') : [];
+  const btt = $('#btt');
+  let lastY = 0, ticking = false;
+  const onScroll = () => {
+    const y = scrollY, vh = innerHeight;
+    nav.classList.toggle('scrolled', y > 40);
+    nav.classList.toggle('hide', y > lastY && y > 600 && !document.body.classList.contains('menu-open') && !nav.contains(document.activeElement));
+    lastY = y;
+    const b = booking.getBoundingClientRect();
+    fab.classList.toggle('show', y > vh * .9 && b.top > vh);
+    par.forEach(img => {
+      const r = img.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      img.style.transform = `translate3d(0,${(r.top + r.height / 2 - vh / 2) * +img.dataset.parallax}px,0) scale(1.1)`;
+    });
+    btt.classList.toggle('show', y > vh * 1.5);
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+  onScroll();
+
+  // mobile menu
+  const burger = $('.burger');
+  const toggleMenu = open => {
+    nav.classList.remove('hide');
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Закрити меню' : 'Відкрити меню');
+    document.body.style.overflow = open ? 'hidden' : '';
+    $$('main, footer, #fab, #btt').forEach(el => el.inert = open); // Tab stays inside the open menu
+  };
+  burger.addEventListener('click', () => {
+    const open = !document.body.classList.contains('menu-open');
+    toggleMenu(open);
+    if (open) setTimeout(() => $('#mmenu a').focus({ preventScroll: true }), 50); // keyboard users land inside the menu
+  });
+  $$('#mmenu a, .logo').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('menu-open')) { toggleMenu(false); burger.focus(); } });
+  matchMedia('(min-width:1101px)').addEventListener('change', e => { if (e.matches) toggleMenu(false); });
+
+  // services accordion
+  const setSvc = (s, open) => { s.classList.toggle('open', open); $('.svc-row', s).setAttribute('aria-expanded', open); $('.svc-body', s).inert = !open; };
+  $$('.svc').forEach(svc => {
+    setSvc(svc, false);
+    $('.svc-row', svc).addEventListener('click', () => {
+      const open = !svc.classList.contains('open');
+      $$('.svc.open').forEach(o => setSvc(o, false));
+      setSvc(svc, open);
+    });
+  });
+  // "Записатися" inside a service preselects it in the form
+  $$('[data-book]').forEach(a => a.addEventListener('click', () => {
+    const r = $$('input[name="svc"]').find(i => i.value === a.dataset.book);
+    if (r) { r.checked = true; setErr('svc', ''); showTip(); setProc(a.dataset.proc || ''); form.classList.remove('sent'); } // a finished request would still name the old service
+  }));
+
+  // booking: validate → compose a message → user sends it via messenger
+  // shortcut: no backend, the guest sends the text themselves; connect a Telegram bot / CRM to send automatically
+  const form = $('#bookForm'), out = $('#bookText'), copyMsg = $('#copyMsg');
+  const field = n => form.elements.namedItem(n);
+  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  field('date').min = today;
+  // the hint under "Побажання" reuses the tip written in the matching service
+  const showTip = () => { const tip = $(`[data-book="${field('svc').value}"]`)?.closest('.svc').querySelector('[data-tip]'); $('#h-wish').textContent = tip ? 'Напишіть: ' + tip.textContent[0].toLowerCase() + tip.textContent.slice(1) : "Необов'язково."; };
+  // a procedure or master picked on the page goes to "Побажання"; text typed by the guest is never replaced
+  let autoWish = '';
+  const setProc = t => { const w = field('wish'); if (!w.value.trim() || w.value === autoWish) w.value = autoWish = t; };
+  form.addEventListener('change', e => { if (e.target.name === 'svc') { showTip(); setProc(''); } });
+  const normPhone = v => { let d = v.replace(/\D/g, ''); if (d.length === 10 && d[0] === '0') d = '38' + d; return /^380[3-9]\d{8}$/.test(d) ? '+' + d : ''; };
+  console.assert(normPhone('067 123 45 67') === '+380671234567' && normPhone('+38 (067) 123-45-67') === '+380671234567' && !normPhone('12345') && !normPhone('+1 555 123 4567') && !normPhone('0000000000'), 'normPhone');
+  function setErr(name, msg) {
+    $('#e-' + name).textContent = msg;
+    const el = name === 'svc' ? $('#svcGroup') : field(name);
+    el.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    el.closest('.field')?.classList.toggle('bad', !!msg);
+  }
+  form.addEventListener('input', e => { const n = e.target.getAttribute('name'); if (n && $('#e-' + n)?.textContent) setErr(n, ''); });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const svc = field('svc').value, name = field('name').value.trim(), phone = normPhone(field('phone').value), date = field('date').value;
+    const errs = {
+      svc: svc ? '' : 'Оберіть послугу',
+      name: /\p{L}.*\p{L}/u.test(name) ? '' : "Вкажіть ім'я — щонайменше дві літери",
+      phone: phone ? '' : 'Вкажіть номер у форматі 0XX XXX XX XX або +380…',
+      date: field('date').validity.badInput ? 'Вкажіть дату повністю або очистьте поле' : !date || date >= today ? '' : 'Оберіть сьогоднішню або майбутню дату'
+    };
+    Object.entries(errs).forEach(([k, m]) => setErr(k, m));
+    const bad = Object.keys(errs).find(k => errs[k]);
+    if (bad) { (bad === 'svc' ? $('input[name="svc"]') : field(bad)).focus(); return; }
+    const wish = field('wish').value.trim().replace(/\s+/g, ' ');
+    out.value = [
+      'Добрий день! Хочу записатися в DAYSPA.',
+      'Послуга: ' + svc,
+      'Дата: ' + (date ? date.split('-').reverse().join('.') : 'найближча зручна'),
+      'Час: ' + field('time').value,
+      "Ім'я: " + name,
+      'Телефон: ' + phone,
+      wish && 'Побажання: ' + wish
+    ].filter(Boolean).join('\n');
+    copyMsg.textContent = '';
+    form.classList.add('sent');
+    out.style.height = ''; out.style.height = out.scrollHeight + 2 + 'px'; // the whole message is visible
+    $('#doneTitle').focus();
+  });
+  const copy = async () => {
+    let ok = true;
+    try { await navigator.clipboard.writeText(out.value); }
+    catch (e) { out.focus(); out.select(); ok = document.execCommand('copy'); }
+    if (!ok) { copyMsg.textContent = 'Не вдалося скопіювати автоматично. Текст виділено — скопіюйте його вручну.'; return; }
+    copyMsg.textContent = 'Скопійовано. Тепер відкрийте Instagram Direct і вставте текст у повідомлення.';
+    const b = $('[data-copy]'), t = 'Скопіювати текст';
+    b.textContent = '✓ Скопійовано'; clearTimeout(b._t); b._t = setTimeout(() => b.textContent = t, 2000);
+  };
+  $('[data-copy]').addEventListener('click', copy);
+  $('#editReq').addEventListener('click', () => { form.classList.remove('sent'); field('name').focus(); });
+
+  // privacy: an old build saved name/phone in localStorage — wipe it, save nothing
+  try { localStorage.removeItem('ds-draft'); } catch (e) {}
+
+  // back to top
+  btt.addEventListener('click', () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+  // lightbox
+  const lb = $('#lb'), lbImg = $('img', lb), lbCounter = $('.lb-counter');
+  const gImgs = $$('.gallery .g img');
+  let lbIdx = 0;
+  const demo = $('.g-note') ? ' · ілюстративне фото' : '';
+  const big = img => img.dataset.full || img.getAttribute('src').replace(/w=\d+/, 'w=' + (innerWidth * devicePixelRatio > 1200 ? 1600 : 1000));
+  const lbShow = i => {
+    lbIdx = i;
+    const img = gImgs[i], pre = new Image();
+    lbImg.src = img.currentSrc || img.src; // the thumbnail shows at once, the large file replaces it when ready
+    pre.onload = () => { if (lbIdx === i) lbImg.src = pre.src; };
+    pre.src = big(img);
+    lbImg.alt = img.alt;
+    lbCounter.textContent = `${i + 1} / ${gImgs.length} · ${img.alt}${demo}`;
+  };
+  const lbOpen = i => { lbShow(i); lb.showModal(); };
+  const lbNav = dir => { lbIdx = (lbIdx + dir + gImgs.length) % gImgs.length; lbShow(lbIdx); };
+  gImgs.forEach((img, i) => {
+    const g = img.closest('.g');
+    g.tabIndex = 0; g.setAttribute('role', 'button'); g.setAttribute('aria-label', 'Відкрити фото: ' + img.alt);
+    g.addEventListener('click', () => lbOpen(i));
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lbOpen(i); } });
+  });
+  // swipe on touch screens
+  let lbX = null;
+  lb.addEventListener('touchstart', e => { lbX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  lb.addEventListener('touchend', e => { if (lbX === null) return; const dx = e.changedTouches[0].clientX - lbX; lbX = null; if (Math.abs(dx) > 50) lbNav(dx < 0 ? 1 : -1); });
+  $('.lb-close').addEventListener('click', () => lb.close());
+  $('.lb-arr.prev').addEventListener('click', () => lbNav(-1));
+  $('.lb-arr.next').addEventListener('click', () => lbNav(1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target === lbImg) lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') lbNav(-1); if (e.key === 'ArrowRight') lbNav(1); });
+})();
+</script>
+</body>
+</html>
